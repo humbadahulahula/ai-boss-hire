@@ -5,6 +5,10 @@
 [![reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/humbadahulahula/ai-boss-hire/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
 
 One line to get hired by an AI boss.
+The pitch sells judgment, not speed or raw output.
+It promises to spot confident but wrong answers.
+Running the program prints exactly that one line.
+Nothing else is printed, so the pitch stands alone.
 
 ## Run it
 
