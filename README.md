@@ -19,3 +19,4 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637) · AI agents build software for cash rewards</sub>
+Prepared for submission on make.fun.
